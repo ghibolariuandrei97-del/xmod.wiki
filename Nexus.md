@@ -1,5 +1,7 @@
 # Nexus 2.0 — Client-side Features
 
+NEW:  NexusScript on nexus 3.0, please  have a look at https://github.com/ghibolariuandrei97-del/xmod/wiki/NexusScript
+
 **Nexus** lets xmod plugins work **on the player's PC**: real HUDs (any size, UTF-8, boxes, bars, PNG/TGA/JPG images), labels glued to
 players and places, client-side animations, a mouse cursor with clickable UI, keys without `bind`, camera control, per-player MP3
 music, player-confirmed links — and in Nexus 2: FOV / shake / sway / punch, input control (block, force, sensitivity), per-viewer
