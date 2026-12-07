@@ -49,6 +49,7 @@
 - [[Memory & Patches|Codex-Memory-Patches]]
 - [[Library & Console|Codex-Library-Console]]
 - [[Recipes & Porting|Codex-Recipes]]
+- [[Fields & Catalog|Codex-Fields-Catalog]]
 
 **ModCreator**
 - [[ModCreator]]
