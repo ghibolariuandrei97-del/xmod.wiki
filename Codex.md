@@ -1,4 +1,4 @@
-# Codex 1.1 — Native Code Access for xmod
+# Codex 1.2 — Native Code Access for xmod
 
 **Codex** is an xmod extension (C++ Metamod plugin) that lets Lua **call, hook and patch any native function** of the game DLL, the engine or any
 loaded module — non-virtual functions, engine internals, functions without hookchains, hard-coded limits, raw memory. It is the successor of
@@ -9,7 +9,12 @@ treemaps.
 > everything they don't cover.
 
 Pages: **Codex** (this) · [[Functions & Types|Codex-Functions-Types]] · [[Hooks|Codex-Hooks]] · [[Finding Code|Codex-Finding-Code]] ·
-[[Memory & Patches|Codex-Memory-Patches]] · [[Library & Console|Codex-Library-Console]] · [[Recipes & Porting|Codex-Recipes]]
+[[Memory & Patches|Codex-Memory-Patches]] · [[Library & Console|Codex-Library-Console]] · [[Recipes & Porting|Codex-Recipes]] ·
+[[Fields & Catalog (1.2)|Codex-Fields-Catalog]]
+
+> **New in 1.2** — every ReGameDLL member variable by name on both platforms (`cx.field(id, "m_iTeam")`), every vtable with its class
+> name (Linux symbols and **Windows RTTI**), `codex.symbols` / `codex.class_of`, and **`codex_research`**: the full catalog of the game
+> DLL in one file, shipped ready for ReGameDLL 5.30 (Linux and Windows, with signatures for mp.dll). See [[Fields & Catalog|Codex-Fields-Catalog]].
 
 ## Mental model
 
