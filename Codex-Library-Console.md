@@ -56,7 +56,14 @@ codex list                                    defined functions with status
 codex info <func>                             everything about one function
 codex patches                                 active patches
 codex cache_clear
+codex class <entity>                          (1.2) C++ class of an entity
+codex field <entity|class> [filter]           (1.2) member variables with Linux/Windows offsets (+ current values for an entity)
+codex vtables [filter]                        (1.2) classes with a vtable (Windows too, from RTTI)
+codex vtable <class|entity> [filter]          (1.2) slots of a class: index, address, name
+codex_research [+sigs] [filter]               (1.2, codex_research.lua) the whole catalog -> data/codex_gamedata*.txt
 ```
+Named fields in the library (1.2): `cx.field(id, name [, index])`, `cx.set_field(id, name, value [, index])`, `cx.field_info`,
+`cx.field_list`, `cx.class_of`, `cx.pdata_db` — see [[Fields & Catalog|Codex-Fields-Catalog]].
 `module+offset` syntax: `game+1A2B0`, `engine+4F00`, `cs.so+8F3C0` (hex). The demo adds `codex_gamedata` (prints `cx.dump()`), `codex_give`, cvars
 `codex_block_c4`, `codex_maxmoney`.
 
