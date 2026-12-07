@@ -110,6 +110,9 @@ Then `adjust`/`follow`, the executable-code check, and Codex stores `module|buil
 pointer** — entity class names (`GiveNamedItem`, `CREATE_NAMED_ENTITY`), `pev->classname/model/targetname`, precache — use **`astring`**, otherwise
 the game later reads freed memory. For `string_t` parameters use `string_t`.
 
+**Memory types (1.2):** `codex.read/write/get/set` also take `string_t` (pool offset ⇄ Lua string), `entity` (CBaseEntity* ⇄ index),
+`edict` (edict_t* ⇄ index) and `ehandle` (EHANDLE ⇄ index, -1 when empty or stale). Named fields: [[Fields & Catalog|Codex-Fields-Catalog]].
+
 **Entity rule:** `entity` needs an entity with private data. A free slot or freed entity → `entity N has no private data (not a valid entity)`.
 
 ## Calling
