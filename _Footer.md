@@ -1,1 +1,1 @@
-xmod 0.4.4 · Nexus 2.0 · Codex 1.1.0 · ModCreator 1.0.0 · xbots 1.0.3 · xcmd 1.1.0 — [repository](https://github.com/ghibolariuandrei97-del/xmod) · [[Function Index|Function-Index]]
+xmod 0.4.5 · Nexus 3 · Codex 1.2.1 · xmod_physics 1.0.0 · ModCreator 1.0.0 · xbots 1.0.3 · xcmd 1.1.0 — [repository](https://github.com/ghibolariuandrei97-del/xmod) · [[Function Index|Function-Index]]
