@@ -82,7 +82,7 @@ Switch tabs with `tab`, `shift+tab`, `1`–`5` or `F1`–`F5`; `q` quits.
 
 Packages come from:
 - **ReHLDS, ReGameDLL_CS, Metamod-R:** the latest GitHub release of github.com/rehlds.
-- **xmod and its packages:** the repository `ghibolariuandrei97-del/xmod`. xcmd recognises the files in its root (`xmod_0.4.4.zip`, `xmod_codex_1.1.0.zip`,
+- **xmod and its packages:** the repository `ghibolariuandrei97-del/xmod`. xcmd recognises the files in its root (`xmod_0.4.5.zip`, `xmod_codex_1.2.1.zip`, `xmod_physics_1.0.0.zip`,
   `xmod_bots_1.0.3.zip`, `modCreator.zip`, `war3.lua`, any `name_1.2.zip` mod).
 - **HLDS:** only when you ask (`xcmd install hlds`), through SteamCMD.
 
@@ -106,8 +106,8 @@ library only once its file is in the repository.
 ```json
 {
   "packages": [
-    { "name": "xmod", "title": "xmod core", "version": "0.4.4", "file": "xmod_0.4.4.zip" },
-    { "name": "codex", "version": "1.1.0", "file": "xmod_codex_1.1.0.zip" },
+    { "name": "xmod", "title": "xmod core", "version": "0.4.5", "file": "xmod_0.4.5.zip" },
+    { "name": "codex", "version": "1.2.1", "file": "xmod_codex_1.2.1.zip" },
     { "name": "xbot", "title": "xbots", "version": "1.0.3", "file": "xmod_bots_1.0.3.zip", "namespace": "bot" },
     { "name": "modcreator", "title": "ModCreator", "version": "1.0.0", "file": "modCreator.zip" },
     { "name": "war3", "title": "Warcraft 3 FT", "kind": "plugin", "version": "1.0", "file": "war3.lua",
