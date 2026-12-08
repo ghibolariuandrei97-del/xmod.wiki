@@ -1,4 +1,4 @@
-# Codex 1.2 — Native Code Access for xmod
+# Codex 1.2.1 — Native Code Access for xmod
 
 **Codex** is an xmod extension (C++ Metamod plugin) that lets Lua **call, hook and patch any native function** of the game DLL, the engine or any
 loaded module — non-virtual functions, engine internals, functions without hookchains, hard-coded limits, raw memory. It is the successor of
