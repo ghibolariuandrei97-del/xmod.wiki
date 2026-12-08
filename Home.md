@@ -17,7 +17,7 @@ Around the core there is a whole ecosystem:
 | [[xbots|xbots]] | Extension + Lua brain: human-like bots with navigation, memory, chat | `xmod.bot.*`, `xmod.call("xbots.*")` |
 | [[xcmd|xcmd]] | Stand-alone app (Windows / Linux): install packages, build FTP upload folders, live monitor, tactical map, world server browser | — |
 
-> Current versions: **xmod 0.4.4** (Nexus 2.0 built in) · **Codex 1.1.0** · **ModCreator 1.0.0** · **xbots 1.0.3** · **xmod_query** (ships with xmod) · **xcmd 1.1.0**
+> Current versions: **xmod 0.4.5** (Nexus 3 built in) · **Codex 1.2.1** · **xmod_physics 1.0.0** · **ModCreator 1.0.0** · **xbots 1.0.3** · **xmod_query** (ships with xmod) · **xcmd 1.1.0**
 
 ---
 
